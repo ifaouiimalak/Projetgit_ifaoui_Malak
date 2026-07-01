@@ -1,1 +1,2 @@
 Ce projet est un TP de gestion de versions avec Git et GitHub.
+Deuxième ligne : mise à jour du projet principal.
